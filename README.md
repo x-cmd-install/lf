@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,608 · **Forks**: 394 · **Open issues**: 1,344 · **Contributors**: 108
+- **Stars**: 9,611 · **Forks**: 395 · **Open issues**: 1,344 · **Contributors**: 108
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 7 | 5 | 3 | 4 | 0 |
-| last60d | 2026-09-30 | 0 | 19 | 7 | 7 | 7 | 0 |
-| 90d | 2026-08-31 | 0 | 29 | 8 | 9 | 9 | 0 |
-| last180d | 2026-06-02 | 1 | 57 | 12 | 19 | 14 | 0 |
-| 360d | 2025-12-04 | 3 | 238 | 16 | 68 | 23 | 0 |
-| last720d | 2024-12-09 | 9 | 464 | 17 | 158 | 33 | 468 |
+| 30d | 2026-10-31 | 0 | 7 | 5 | 3 | 4 | 7 |
+| last60d | 2026-10-01 | 0 | 18 | 7 | 7 | 7 | 21 |
+| 90d | 2026-09-01 | 0 | 29 | 8 | 9 | 9 | 33 |
+| last180d | 2026-06-03 | 1 | 56 | 12 | 19 | 14 | 61 |
+| 360d | 2025-12-05 | 3 | 238 | 16 | 67 | 23 | 233 |
+| last720d | 2024-12-10 | 9 | 464 | 17 | 158 | 33 | 468 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for lf lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:48:19Z._
